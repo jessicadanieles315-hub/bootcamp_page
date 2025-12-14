@@ -4,7 +4,7 @@
         <div class="container mx- auto px-6 lg:px-20">
             <div class="max-w-2xl">
                 <h1 class="text-15x1 font-extrabold mb-6">
-                    Build Your Dream Web Projects
+                    PUSHING CLONE INTO GIT
                 </h1>
 
                 <p class="text-lg mb-8 text-blue-300">
